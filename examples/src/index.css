@@ -1,0 +1,264 @@
+:root {
+  font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+  color: #16324f;
+  background: #edf3f7;
+  font-synthesis: none;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+button,
+select {
+  font: inherit;
+}
+
+button {
+  min-height: 36px;
+  padding: 0 12px;
+  border: 1px solid #397da7;
+  border-radius: 7px;
+  background: #397da7;
+  color: #fff;
+  font-family: inherit;
+  font-weight: 700;
+  line-height: 1.2;
+  cursor: pointer;
+  transition:
+    background-color 120ms ease,
+    border-color 120ms ease,
+    box-shadow 120ms ease;
+}
+button:hover:not(:disabled) {
+  border-color: #2e6f98;
+  background: #2e6f98;
+}
+button:focus-visible {
+  outline: 3px solid rgba(57, 125, 167, 0.28);
+  outline-offset: 2px;
+}
+button:disabled {
+  border-color: #b9cbd6;
+  background: #dce6eb;
+  color: #718695;
+  cursor: not-allowed;
+}
+button.secondary {
+  color: #2878a8;
+  background: #edf6fa;
+}
+button.secondary:hover:not(:disabled) {
+  border-color: #8eafc2;
+  background: #f3f8fb;
+}
+button.secondary:disabled {
+  border-color: #cbd7de;
+  background: #eef3f6;
+  color: #8294a0;
+}
+
+.app-shell {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 38px 28px 56px;
+}
+.app-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 32px;
+  align-items: end;
+  margin-bottom: 28px;
+}
+.app-header p {
+  margin-bottom: 0;
+  color: #557087;
+}
+
+.example-picker {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  min-width: 210px;
+  color: #557087;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.example-picker select {
+  min-width: 170px;
+  padding: 9px 30px 9px 10px;
+  border: 1px solid #b8ccd8;
+  border-radius: 8px;
+  color: #16324f;
+  background: white;
+  cursor: pointer;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: normal;
+  text-transform: none;
+}
+
+.example-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 9px;
+  padding: 16px 22px;
+  border-bottom: 1px solid #e2ebf0;
+}
+
+.theme-toggle {
+  padding: 9px 14px;
+  border: 1px solid #b8ccd8;
+  border-radius: 8px;
+  color: #16324f;
+  background: white;
+  cursor: pointer;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.theme-toggle:hover {
+  background: #f4f8fa;
+}
+
+.eyebrow {
+  display: block;
+  color: #2878a8;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.hint {
+  flex: 1 1 220px;
+  color: #557087;
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+h1,
+h2,
+p {
+  margin-top: 0;
+}
+
+h1 {
+  margin-bottom: 8px;
+  font-size: clamp(30px, 5vw, 48px);
+  letter-spacing: -0.04em;
+}
+
+.app-header p {
+  margin-bottom: 0;
+  color: #557087;
+}
+
+.example-panel {
+  overflow: hidden;
+  border: 1px solid #d5e1e8;
+  border-radius: 16px;
+  background: white;
+  box-shadow: 0 14px 42px rgb(22 50 79 / 9%);
+}
+
+.panel-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 23px 25px;
+  border-bottom: 1px solid #e2ebf0;
+}
+
+.panel-heading h2 {
+  margin: 5px 0 0;
+  max-width: 760px;
+  font-size: 17px;
+  font-weight: 500;
+  line-height: 1.45;
+}
+
+.step-badge {
+  flex: 0 0 auto;
+  padding: 7px 10px;
+  border-radius: 999px;
+  color: #557087;
+  background: #edf3f7;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.graph-frame {
+  display: block;
+  height: 490px;
+  background: linear-gradient(135deg, #f8fbfc, #edf5f8);
+}
+
+.vue-component-node-style-graph {
+  height: 570px;
+}
+
+.vuetify-org-chart-dark .vue-org-chart-edge {
+  stroke: #6c8ca2;
+}
+
+.tooltip-content {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 11px 14px;
+  border: 2px solid;
+  border-radius: 9px;
+  background: white;
+  box-shadow: 0 8px 22px rgba(22, 50, 79, 0.18);
+  color: #16324f;
+}
+
+.tooltip-content-dark {
+  border-color: #526579;
+  color: #f2f6fa;
+  background: #263544;
+}
+.label rect {
+  fill: #fff;
+  stroke: #8296a5;
+}
+
+.node {
+  fill: #b9def0;
+  stroke: #52758c;
+  stroke-width: 2px;
+}
+
+@media (max-width: 700px) {
+  .app-shell {
+    padding: 24px 14px 36px;
+  }
+
+  .graph-frame {
+    height: 420px;
+  }
+
+  .vue-component-node-style-graph {
+    height: 470px;
+  }
+
+  .header-row {
+    flex-direction: column;
+  }
+
+  .example-selector select {
+    width: 100%;
+  }
+}

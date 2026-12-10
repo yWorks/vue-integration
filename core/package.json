@@ -1,0 +1,65 @@
+{
+  "name": "@yfiles/vue-integration",
+  "version": "1.0.0",
+  "description": "Vue integration for yFiles for HTML",
+  "keywords": [
+    "diagram",
+    "graph",
+    "javascript",
+    "library",
+    "typescript",
+    "vue",
+    "yfiles"
+  ],
+  "homepage": "https://docs.yworks.com/vue-integration/",
+  "bugs": {
+    "url": "https://www.yworks.com/contact"
+  },
+  "license": "SEE LICENSE IN ./LICENSE",
+  "author": {
+    "name": "yFiles for HTML team @ yWorks GmbH",
+    "email": "yfileshtml@yworks.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yWorks/vue-integration.git"
+  },
+  "files": [
+    "dist",
+    "images",
+    "package.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "type": "module",
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./style.css": "./dist/style.css"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build --config vite.config.ts && tsdown --config tsdown.config.ts",
+    "lint": "oxlint",
+    "fmt": "oxfmt",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "@vitejs/plugin-vue": "^6.0.10",
+    "tsdown": "^0.23.1",
+    "typescript": "~7.0.2",
+    "vite": "^8.3.7",
+    "vue-tsc": "^3.3.14"
+  },
+  "peerDependencies": {
+    "@yfiles/yfiles": "^31.0.0 || ^32.0.0",
+    "vue": "^3.5.45"
+  }
+}

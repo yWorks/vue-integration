@@ -1,0 +1,16 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "noEmit": true,
+    "types": ["node", "vite/client"]
+  },
+  "include": [
+    "playwright.config.ts",
+    "vite.playwright.config.ts",
+    "core/tests/browser/**/*.ts",
+    "core/tests/browser/**/*.vue",
+    "core/src/**/*.vue",
+    "core/src/**/*.ts",
+    "core/vue.d.ts"
+  ]
+}

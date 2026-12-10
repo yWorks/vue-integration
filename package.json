@@ -1,0 +1,40 @@
+{
+  "allowScripts": {
+    "canvas@3.2.3": true,
+    "esbuild@0.28.2": true
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.0",
+    "@types/node": "^26.6.6",
+    "@vitejs/plugin-vue": "^6.0.10",
+    "canvas": "^3.2.3",
+    "jsdom": "^29.1.1",
+    "oxfmt": "^0.78.0",
+    "oxlint": "^1.93.0",
+    "typescript": "~6.0.3",
+    "vite": "^8.3.7",
+    "vue": "^3.5.45"
+  },
+  "name": "yfiles-vue-integration",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "dev:playwright": "vite --config vite.playwright.config.ts --host localhost",
+    "fmt": "oxfmt",
+    "lint": "oxlint",
+    "preview": "vite preview",
+    "test": "playwright test --project=chromium",
+    "test:cross-browser": "playwright test",
+    "test:debug": "playwright test --project=chromium --debug",
+    "test:headed": "playwright test --project=chromium --headed",
+    "test:repeat": "playwright test --project=chromium --repeat-each=3",
+    "test:run": "playwright test --project=chromium",
+    "typecheck:test": "vue-tsc --noEmit -p tsconfig.playwright.json && vue-tsc --noEmit -p tsconfig.test-types.json"
+  },
+  "type": "module",
+  "version": "1.0.0",
+  "workspaces": [
+    "core",
+    "examples"
+  ]
+}
